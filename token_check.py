@@ -8,8 +8,8 @@ import json
 url = "http://127.0.0.1:8000/api/token/"
 
 data = urllib.parse.urlencode({
-    "username": "nimesh",
-    "password": "nimesh0007"
+    "username": "API_USERNAME",
+    "password": "API_PASSWORD"
 }).encode()
 
 request = urllib.request.Request(url, data=data)
